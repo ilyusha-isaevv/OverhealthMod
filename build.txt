@@ -1,6 +1,6 @@
 displayName = Overhealth
 author = JADen
-version = 1.4.1
+version = 1.4.2
 weakReferences = CalamityEntropy, CalamityMod, StarsAbove, ThoriumMod
 buildIgnore = Debug/*, Other/*, *.aseprite
 side = Both
