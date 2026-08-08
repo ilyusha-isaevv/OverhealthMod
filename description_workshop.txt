@@ -25,7 +25,7 @@ Currently this mod has the following supported mods:
     [/tr]
     [tr]
         [td][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3316697363]Calamity Entropy[/url][/td]
-        [td]v3.23[/td]
+        [td]v3.31[/td]
         [td]Several caps are not patched (e.g. Azafure Healing Tower), because their healing is too little.[/td]
     [/tr]
     [tr]

@@ -11,7 +11,7 @@
 	<!-- References -->
 	<ItemGroup>
 		<Reference Include="CalamityEntropy">
-			<HintPath>..\ModAssemblies\CalamityEntropy_v3.20.dll</HintPath>
+			<HintPath>..\ModAssemblies\CalamityEntropy_v3.31.dll</HintPath>
 		</Reference>
 		<Reference Include="CalamityMod">
 			<HintPath>..\ModAssemblies\CalamityMod_v2.2.1.dll</HintPath>
