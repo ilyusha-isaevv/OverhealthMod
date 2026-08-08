@@ -40,7 +40,7 @@ Currently this mod has the following supported mods:
     [/tr]
     [tr]
         [td][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2909886416]Thorium Mod[/url][/td]
-        [td]v1.7.2.7[/td]
+        [td]v1.7.2.8[/td]
         [td]Adjust decay rate multiplier for Healing Class gameplay.[/td]
     [/tr]
 [/table]
