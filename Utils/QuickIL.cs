@@ -26,6 +26,14 @@ public static class QuickIL
     {
         if (methodInfo == null)
             throw new NullReferenceException("Method not found");
-        MonoModHooks.Modify(methodInfo, manipulator);
+
+        try
+        {
+            MonoModHooks.Modify(methodInfo, manipulator);
+        }
+        catch (InvalidProgramException ipe)
+        {
+            ModLoader.GetMod("OverhealthMod").Logger.Error($"Failed to patch method {methodInfo.Name} of type {methodInfo.DeclaringType.Name} (Mod: {methodInfo.DeclaringType.Assembly.GetName().Name}). If you see this error message, please report to Overhealth author.", ipe);
+        }
     }
 }
